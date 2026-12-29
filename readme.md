@@ -50,6 +50,7 @@ Comparison of the major tools: Which one is best for what?
 **Video & Animation**
 
 - [Veo (Google)](https://gemini.google/overview/video-generation/) - Google's high-fidelity video generation model for creating professional cinematic clips.
+- [LobbyClip](https://www.lobbyclip.com/) - Combines two photos into hotel-lobby duo videos in the browser; free layout previews and paid MP4 generation.
 
 **Music & Audio**
 
