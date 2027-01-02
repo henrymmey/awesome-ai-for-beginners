@@ -50,6 +50,7 @@ Comparison of the major tools: Which one is best for what?
 **Video & Animation**
 
 - [Veo (Google)](https://gemini.google/overview/video-generation/) - Google's high-fidelity video generation model for creating professional cinematic clips.
+- [GenPlenty](https://genplenty.com/) - Upload a photo and describe how it should move to make a short video. Check the credit cost before you start. Paid subscription.
 
 **Music & Audio**
 
